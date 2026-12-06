@@ -1,3 +1,5 @@
+<img width="200" alt="Profile Photo" src="https://github.com/user-attachments/assets/5e47fe90-abe4-4136-ad99-8bdafb3ca6b1" />
+
 # Hi there 👋, I'm Samantha Nicole V. Arcilla
 
 I am **Samantha Nicole V. Arcilla**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
