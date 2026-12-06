@@ -1,4 +1,6 @@
-<img width="200" alt="Profile Photo" src="https://github.com/user-attachments/assets/5e47fe90-abe4-4136-ad99-8bdafb3ca6b1" />
+<p align="center">
+  <img width="200" alt="Samantha Nicole V. Arcilla" src="https://github.com/user-attachments/assets/5e47fe90-abe4-4136-ad99-8bdafb3ca6b1" />
+</p>
 
 # Hi there 👋, I'm Samantha Nicole V. Arcilla
 
@@ -7,7 +9,7 @@ I am **Samantha Nicole V. Arcilla**, with a flair for coding and database manage
 ---
 
 ### 🎓 Education
-* **BS Information Technology** — New Era University *(2025 – Present)*
+* **BS Information Technology** — New Era University *(2021 – Present)*
 
 ---
 
@@ -34,5 +36,8 @@ I am **Samantha Nicole V. Arcilla**, with a flair for coding and database manage
 ---
 
 ### 📫 You may reach me at:
+* **LinkedIn:** [Samantha Nicole Arcilla](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
+* **Email:** [arcillasamantha0@gmail.com](mailto:arcillasamantha0@gmail.com)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arcillasamantha0@gmail.com)
