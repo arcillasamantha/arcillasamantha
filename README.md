@@ -35,4 +35,4 @@ I am **Samantha Nicole V. Arcilla**, with a flair for coding and database manage
 
 ### 📫 You may reach me at:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juandelacruz@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arcillasamantha0@gmail.com)
