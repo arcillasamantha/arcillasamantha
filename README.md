@@ -1,6 +1,7 @@
 <p align="center">
-  <img width="200" alt="Samantha Nicole V. Arcilla" src="https://github.com/user-attachments/assets/5e47fe90-abe4-4136-ad99-8bdafb3ca6b1" />
+  <img width="200" alt="Samantha Nicole V. Arcilla" src="https://github.com/user-attachments/assets/f5e455d1-fc05-4e30-a145-e67ff07a3ca5" />
 </p>
+
 
 # Hi there 👋, I'm Samantha Nicole V. Arcilla
 
