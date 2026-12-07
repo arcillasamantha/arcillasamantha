@@ -50,4 +50,24 @@ New Era University
 ![IBM DB2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-D8A7B1?style=for-the-badge&logo=ibm&logoColor=2B1B1E)
 
 ### Design & Development Tools
-![Figma](https
+![Figma](https://img.shields.io/badge/FIGMA-B88692?style=for-the-badge&logo=figma&logoColor=FFFFFF)
+![Lucidchart](https://img.shields.io/badge/LUCIDCHART-B88692?style=for-the-badge&logo=lucid&logoColor=FFFFFF)
+![Jaspersoft Studio](https://img.shields.io/badge/JASPERSOFT%20STUDIO-B88692?style=for-the-badge)
+![Eclipse](https://img.shields.io/badge/ECLIPSE-B88692?style=for-the-badge&logo=eclipseide&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GITHUB-B88692?style=for-the-badge&logo=github&logoColor=FFFFFF)
+
+---
+
+## 🎬 Featured Project
+
+* **CinePop** — Contributed to the design and development of the CinePop application, applying database management, user interface design, and software development skills.
+
+---
+
+## 📫 You May Reach Me At
+
+* **LinkedIn:** [Samantha Nicole Arcilla](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
+* **Email:** [arcillasamantha0@gmail.com](mailto:arcillasamantha0@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-D8A7B1?style=for-the-badge&logo=linkedin&logoColor=2B1B1E)](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
+[![Email](https://img.shields.io/badge/EMAIL-B88692?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:arcillasamantha0@gmail.com)
