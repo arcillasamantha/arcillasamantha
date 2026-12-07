@@ -39,34 +39,15 @@ New Era University
 ## 🌱 Skills & Technologies
 
 ### Programming Languages
-![Java](https://img.shields.io/badge/JAVA-F8C8DC?style=for-the-badge&logo=openjdk&logoColor=333333)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F8C8DC?style=for-the-badge&logo=javascript&logoColor=333333)
+![Java](https://img.shields.io/badge/JAVA-D8A7B1?style=for-the-badge&logo=openjdk&logoColor=2B1B1E)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-D8A7B1?style=for-the-badge&logo=javascript&logoColor=2B1B1E)
 
 ### Web Development
-![HTML5](https://img.shields.io/badge/HTML5-A3B18A?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-A3B18A?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-B88692?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-B88692?style=for-the-badge&logo=css3&logoColor=FFFFFF)
 
 ### Database Management
-![IBM DB2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-F8C8DC?style=for-the-badge&logo=ibm&logoColor=333333)
+![IBM DB2 Cloud](https://img.shields.io/badge/IBM%20DB2%20CLOUD-D8A7B1?style=for-the-badge&logo=ibm&logoColor=2B1B1E)
 
 ### Design & Development Tools
-![Figma](https://img.shields.io/badge/FIGMA-A3B18A?style=for-the-badge&logo=figma&logoColor=white)
-![Lucidchart](https://img.shields.io/badge/LUCIDCHART-A3B18A?style=for-the-badge&logo=lucid&logoColor=white)
-![Jaspersoft Studio](https://img.shields.io/badge/JASPERSOFT%20STUDIO-A3B18A?style=for-the-badge)
-![Eclipse](https://img.shields.io/badge/ECLIPSE-A3B18A?style=for-the-badge&logo=eclipseide&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-A3B18A?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🎬 Featured Project
-
-* **CinePop** — Contributed to the design and development of the CinePop application, applying database management, user interface design, and software development skills.
-
----
-
-## 📫 You May Reach Me At
-
-* **LinkedIn:** [Samantha Nicole Arcilla](https://www.linkedin.com/in/arcilla-samantha-nicole-05389b454)
-* **Email:** [arcillasamantha0@gmail.com](mailto:arcillasamantha0@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F8C8DC?style=for-the-badge&logo=linkedin&logoColor=333333)](
+![Figma](https
