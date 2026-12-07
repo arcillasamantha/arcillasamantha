@@ -4,14 +4,7 @@
 
 <h1 align="center">Samantha Nicole V. Arcilla</h1>
 
----
 
-<p align="center">
-  <strong>Second Year BS Information Technology Student</strong><br><br>
-  Welcome to my GitHub Profile!
-</p>
-
----
 
 ## About Me
 
